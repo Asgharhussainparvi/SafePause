@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SafePause - Think Before You Share</title>
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="nav"><a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="28" height="28">SafePause</a>
+<nav><a href="#scanner">Scanner</a><a href="#checklist">Checklist</a><a href="#privacy">Privacy</a></nav></header>
+<main id="top">
+<section class="hero"><h1>Think Before You Share.</h1>
+<p>Pause. Check. Protect. Paste your text and SafePause flags possible private details before you send it anywhere.</p>
+<p class="notice" role="note">&#128274; Your text stays in your browser. SafePause does not upload or store your submitted content.</p></section>
+
+<section id="scanner" class="panel"><h2>Check your text</h2>
+<label for="input" class="sr">Text to scan</label>
+<textarea id="input" rows="9" placeholder="Paste your message, email, document text, or anything you plan to share..."></textarea>
+<div class="row"><button id="scan" class="btn primary">Scan for Risks</button>
+<button id="demo" class="btn">Try Demo Example</button>
+<button id="clear" class="btn ghost">Clear All</button></div>
+<p id="msg" class="msg" role="status" aria-live="polite"></p></section>
+
+<section id="results" class="panel"><h2>Privacy report</h2>
+<div id="empty" class="empty">No report yet. Paste some text and select <strong>Scan for Risks</strong>, or try the demo.</div>
+<div id="report" hidden>
+<div class="stats"><div><b id="sTotal">0</b>Total findings</div><div class="high"><b id="sHigh">0</b>High risk</div><div class="med"><b id="sMed">0</b>Medium risk</div><div class="rev"><b id="sRev">0</b>To review</div></div>
+<ul id="findings" class="findings"></ul>
+<button id="protect" class="btn primary" hidden>Protect My Text</button></div></section>
+
+<section id="compare" class="panel" hidden><h2>Original vs protected</h2>
+<div class="cols"><div><h3>Original Text</h3><pre id="orig"></pre></div>
+<div><h3>Protected Text</h3><pre id="prot" class="safe"></pre><button id="copy" class="btn">Copy Protected Text</button></div></div>
+<p class="small">Your original text above is never changed. Read the protected version before sharing.</p></section>
+
+<section id="checklist" class="panel"><h2>Safety checklist</h2>
+<ul class="checks">
+<li><label><input type="checkbox"> Have I removed personal phone numbers?</label></li>
+<li><label><input type="checkbox"> Have I removed OTPs and passwords?</label></li>
+<li><label><input type="checkbox"> Have I checked email addresses?</label></li>
+<li><label><input type="checkbox"> Have I checked private addresses?</label></li>
+<li><label><input type="checkbox"> Am I comfortable sharing the remaining content?</label></li></ul>
+<p id="checkDone" class="msg ok" hidden>All items checked. Share only if you are comfortable.</p></section>
+
+<section id="privacy" class="panel"><h2>Privacy and limits</h2>
+<p>All scanning and redaction run in your browser with JavaScript. There is no server, database, analytics, or tracking.</p>
+<ul><li>Detection is pattern-based. Some sensitive details will be missed.</li>
+<li>Some findings are false positives. A URL is not automatically malicious, and a numeric code is not necessarily an OTP.</li>
+<li>Always review protected text yourself. SafePause cannot guarantee privacy.</li></ul></section>
+</main>
+<footer>SafePause - built for SafeSpace Hacks. Demo data is fictional.</footer>
+<script src="script.js"></script></body></html>
